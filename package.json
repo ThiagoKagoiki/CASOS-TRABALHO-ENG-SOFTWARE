@@ -1,17 +1,22 @@
 {
   "name": "lar-estoque",
   "version": "1.0.0",
-  "description": "Provas de conceito: triagem de doações e baixa por setor com FEFO",
-  "type": "module",
-  "private": true,
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
   "scripts": {
     "test": "vitest run",
-    "test:watch": "vitest",
-    "typecheck": "tsc --noEmit"
+    "test:detalhado": "vitest run --reporter=verbose"
   },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
   "devDependencies": {
-    "tsx": "^4.20.0",
-    "typescript": "^5.9.0",
-    "vitest": "^3.2.0"
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
   }
 }
