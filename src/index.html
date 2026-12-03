@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estoque Lar do Seu Doca</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="side">
+      <div class="brand">
+        <svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true">
+          <rect width="42" height="42" rx="12" fill="#E0A100"/>
+          <path d="M9 21 21 10l12 11v12H9z" fill="none" stroke="#2B1D00" stroke-width="2.6" stroke-linejoin="round"/>
+          <path d="M21 21v8M17 25h8" stroke="#2B1D00" stroke-width="2.6" stroke-linecap="round"/>
+        </svg>
+        <div><b>Lar do Seu Doca</b><span>Estoque e doações</span></div>
+      </div>
+
+      <nav class="nav" id="nav" aria-label="Seções"></nav>
+
+      <div class="side-foot">
+        <span>Tudo aqui roda as classes reais das PoCs (poc.bundle.js). O estoque começa vazio e os dados ficam salvos só neste navegador.</span>
+        <button class="btn btn-ghost btn-sm" type="button" data-action="reset">Apagar todos os dados</button>
+      </div>
+    </aside>
+
+    <main id="main" tabindex="-1">
+      <div class="toolbar">
+        <div class="field">
+          <label for="hoje">Data de referência (hoje)</label>
+          <input class="in" id="hoje" type="date">
+        </div>
+        <button class="btn btn-ghost" type="button" data-action="hoje-real">Usar a data atual</button>
+        <p>Esta data é passada como <code>hoje</code> para <code>Doacao</code>, <code>TriagemService</code>, <code>SeletorFEFO</code> e <code>BaixaService</code>. Avance-a para ver lotes vencerem.</p>
+      </div>
+
+      <div id="view"></div>
+    </main>
+  </div>
+
+  <div id="toasts" role="status" aria-live="polite"></div>
+
+  <script src="poc.bundle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
